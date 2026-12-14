@@ -406,6 +406,17 @@
         "db_online_win_amd64": "d601ccc5716e5c66ac7e3f2909f4042d210c707fd10a44e8ac5ff51e11b7db38",
         "db_online_win_arm64": "27a123cc5db70198522da33fa25d8ad1007ebf5e025acd7c074d19cdce5ab5db"
       }
+    },
+    "v1.23.279": {
+      "support": true,
+      "files": {
+        "db_online_linux_amd64": "721c331e29fe940c9cabd4fbfabe558b1ec284305d5df1fcf02d4c0c60c6d356",
+        "db_online_linux_arm64": "84f19d5ece90b105d4b46ee528c13551ad48a5785b9a4837dc7286d66ac6ba3a",
+        "db_online_darwin_amd64": "3102e5ef3caa07683cb116055374adb7eb6a8de5393383810174f3ff1b3a0097",
+        "db_online_darwin_arm64": "9933a24c05dda6b05b8db067db1ab0cb5bdf3fb01e258cde888d835d6c1f37af",
+        "db_online_win_amd64": "e64c5079dd36f97f8da2b7bad34cdc34a2e0e5e71daaff4d06ff61e932eca136",
+        "db_online_win_arm64": "5c466cf0b20face93fc93ed6e2badb2ec0e08b197d2a60265a4e38e83cd4109c"
+      }
     }
   },
   "signature": null
