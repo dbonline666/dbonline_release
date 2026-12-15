@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "imageEndpoint": "https://tp.spfcas.com",
+  "imageEndpoint": "https://tp.mllsh.com",
   "apiEndpoints": [
     {
       "url": "https://apidd.spthgb.com",
